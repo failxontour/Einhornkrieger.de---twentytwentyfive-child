@@ -1,0 +1,30 @@
+/*
+Tags: News,blog
+Theme Name: Einhornkrieger.de | twentytwentyfive-child
+Theme URI: https://einhornkrieger.de/
+Description: A child theme of the Twenty Twenty Five default WordPress theme
+Author: failxontour
+Author URI: https://failxontour.com
+Template: twentytwentyfive
+Version: 1.0.0
+Text Domain: twentytwentyfive-child.
+Copyright: © 2025 Einhornkrieger.de | Made by failxontour - Alle Rechte vorbehalten.
+Tested up to: 6.8
+Requires PHP: 8.4
+License: GNU General Public License v2.0 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+*/
+.wp-block-search__button{
+  padding:0;
+  margin:0 0 8px 0;
+}
+.wp-block-search__input{
+  padding:0;
+  margin:0 0 8px 0;
+}
+form#contact-form input, textarea {
+    width: 100%;
+}
+h1.wp-block-post-title.has-xx-large-font-size{
+  text-align: center;
+}
