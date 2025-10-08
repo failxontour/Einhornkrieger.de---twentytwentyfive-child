@@ -47,7 +47,8 @@ function twentytwentyfive_child_assets() {
 add_action( 'wp_enqueue_scripts', 'twentytwentyfive_child_assets' );
 
 
-function mein_child_theme_script() {
+function mein_child_theme_script() 
+/*{
     wp_enqueue_script(
         'accessibility-script', // Eindeutiger Handle-Name für das Skript
         'https://cdn.consentmanager.net/delivery/js/accessibility.min.js', // URL des Skripts
@@ -55,7 +56,8 @@ function mein_child_theme_script() {
         null, // Versionsnummer (optional)
         true // Skript in der Fußzeile laden
     );
-
+*/
+}
     // Inline Script, um die Attribute hinzuzufügen
     $inline_script = '
         document.addEventListener("DOMContentLoaded", function() {
